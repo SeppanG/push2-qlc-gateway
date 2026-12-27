@@ -1,0 +1,624 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE InputProfile>
+<InputProfile xmlns="http://www.qlcplus.org/InputProfile">
+ <Creator>
+  <Name>Q Light Controller Plus</Name>
+  <Version>4.13.1</Version>
+  <Author>push2-qlc-gateway</Author>
+ </Creator>
+ <Manufacturer>Ableton</Manufacturer>
+ <Model>Push2 Gateway</Model>
+ <Type>MIDI</Type>
+ <Channel Number="3">
+  <Name>[4] Tap Tempo - CC3</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="9">
+  <Name>[10] Metronome - CC9</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="14">
+  <Name>[15] Tempo Encoder - CC14</Name>
+  <Type>Slider</Type>
+ </Channel>
+ <Channel Number="15">
+  <Name>[16] Swing Encoder - CC15</Name>
+  <Type>Slider</Type>
+ </Channel>
+ <Channel Number="20">
+  <Name>[21] Sotto display 1 - CC20</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="21">
+  <Name>[22] Sotto display 2 - CC21</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="22">
+  <Name>[23] Sotto display 3 - CC22</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="23">
+  <Name>[24] Sotto display 4 - CC23</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="24">
+  <Name>[25] Sotto display 5 - CC24</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="25">
+  <Name>[26] Sotto display 6 - CC25</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="26">
+  <Name>[27] Sotto display 7 - CC26</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="27">
+  <Name>[28] Sotto display 8 - CC27</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="28">
+  <Name>[29] Master - CC28</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="29">
+  <Name>[30] Stop Clip - CC29</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="30">
+  <Name>[31] Setup - CC30</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="31">
+  <Name>[32] Layout - CC31</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="35">
+  <Name>[36] Convert - CC35</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="36">
+  <Name>[37] 1/4 - CC36</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="37">
+  <Name>[38] 1/4t - CC37</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="38">
+  <Name>[39] 1/8 - CC38</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="39">
+  <Name>[40] 1/8t - CC39</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="40">
+  <Name>[41] 1/16 - CC40</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="41">
+  <Name>[42] 1/16t - CC41</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="42">
+  <Name>[43] 1/32 - CC42</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="43">
+  <Name>[44] 1/32t - CC43</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="44">
+  <Name>[45] Freccia sinistra - CC44</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="45">
+  <Name>[46] Freccia destra - CC45</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="46">
+  <Name>[47] Freccia su - CC46</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="47">
+  <Name>[48] Freccia giu - CC47</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="48">
+  <Name>[49] Select - CC48</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="49">
+  <Name>[50] Shift - CC49</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="50">
+  <Name>[51] Note - CC50</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="51">
+  <Name>[52] Session - CC51</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="52">
+  <Name>[53] Add Device - CC52</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="53">
+  <Name>[54] Add Track - CC53</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="54">
+  <Name>[55] Octave Down - CC54</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="55">
+  <Name>[56] Octave Up - CC55</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="56">
+  <Name>[57] Repeat - CC56</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="57">
+  <Name>[58] Accent - CC57</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="58">
+  <Name>[59] Scale - CC58</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="59">
+  <Name>[60] User - CC59</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="60">
+  <Name>[61] Mute - CC60</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="61">
+  <Name>[62] Solo - CC61</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="62">
+  <Name>[63] Page Left - CC62</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="63">
+  <Name>[64] Page Right - CC63</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="71">
+  <Name>[72] Dimmer - CC71</Name>
+  <Type>Slider</Type>
+ </Channel>
+ <Channel Number="72">
+  <Name>[73] Master - CC72</Name>
+  <Type>Slider</Type>
+ </Channel>
+ <Channel Number="73">
+  <Name>[74] PAN - CC73</Name>
+  <Type>Slider</Type>
+ </Channel>
+ <Channel Number="74">
+  <Name>[75] TILT - CC74</Name>
+  <Type>Slider</Type>
+ </Channel>
+ <Channel Number="75">
+  <Name>[76] Rosso - CC75</Name>
+  <Type>Slider</Type>
+ </Channel>
+ <Channel Number="76">
+  <Name>[77] Verde - CC76</Name>
+  <Type>Slider</Type>
+ </Channel>
+ <Channel Number="77">
+  <Name>[78] Blu - CC77</Name>
+  <Type>Slider</Type>
+ </Channel>
+ <Channel Number="78">
+  <Name>[79] Bianco - CC78</Name>
+  <Type>Slider</Type>
+ </Channel>
+ <Channel Number="79">
+  <Name>[80] Grand Master - CC79</Name>
+  <Type>Slider</Type>
+ </Channel>
+ <Channel Number="85">
+  <Name>[86] Play - CC85</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="86">
+  <Name>[87] Record - CC86</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="87">
+  <Name>[88] New - CC87</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="88">
+  <Name>[89] Duplicate - CC88</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="89">
+  <Name>[90] Automate - CC89</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="90">
+  <Name>[91] Fixed Length - CC90</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="102">
+  <Name>[103] Sopra display 1 - CC102</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="103">
+  <Name>[104] Sopra display 2 - CC103</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="104">
+  <Name>[105] Sopra display 3 - CC104</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="105">
+  <Name>[106] Sopra display 4 - CC105</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="106">
+  <Name>[107] Sopra display 5 - CC106</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="107">
+  <Name>[108] Sopra display 6 - CC107</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="108">
+  <Name>[109] Sopra display 7 - CC108</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="109">
+  <Name>[110] Sopra display 8 - CC109</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="110">
+  <Name>[111] Device - CC110</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="111">
+  <Name>[112] Browse - CC111</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="112">
+  <Name>[113] Mix - CC112</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="113">
+  <Name>[114] Clip - CC113</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="116">
+  <Name>[117] Quantize - CC116</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="117">
+  <Name>[118] Double Loop - CC117</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="118">
+  <Name>[119] Delete - CC118</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="119">
+  <Name>[120] Undo - CC119</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="128">
+  <Name>[129] Tocco Dimmer - Nota 0</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="129">
+  <Name>[130] Tocco Master - Nota 1</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="130">
+  <Name>[131] Tocco PAN - Nota 2</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="131">
+  <Name>[132] Tocco TILT - Nota 3</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="132">
+  <Name>[133] Tocco Rosso - Nota 4</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="133">
+  <Name>[134] Tocco Verde - Nota 5</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="134">
+  <Name>[135] Tocco Blu - Nota 6</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="135">
+  <Name>[136] Tocco Bianco - Nota 7</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="136">
+  <Name>[137] Tocco Grand Master - Nota 8</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="137">
+  <Name>[138] Tocco Swing Encoder - Nota 9</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="138">
+  <Name>[139] Tocco Tempo Encoder - Nota 10</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="140">
+  <Name>[141] Tocco Touch Strip - Nota 12</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="164">
+  <Name>[165] Pad (R8C1) - Nota 36</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="165">
+  <Name>[166] Pad (R8C2) - Nota 37</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="166">
+  <Name>[167] Pad (R8C3) - Nota 38</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="167">
+  <Name>[168] Pad (R8C4) - Nota 39</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="168">
+  <Name>[169] Pad (R8C5) - Nota 40</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="169">
+  <Name>[170] Pad (R8C6) - Nota 41</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="170">
+  <Name>[171] Pad (R8C7) - Nota 42</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="171">
+  <Name>[172] Pad (R8C8) - Nota 43</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="172">
+  <Name>[173] Pad (R7C1) - Nota 44</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="173">
+  <Name>[174] Pad (R7C2) - Nota 45</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="174">
+  <Name>[175] Pad (R7C3) - Nota 46</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="175">
+  <Name>[176] Pad (R7C4) - Nota 47</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="176">
+  <Name>[177] Pad (R7C5) - Nota 48</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="177">
+  <Name>[178] Pad (R7C6) - Nota 49</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="178">
+  <Name>[179] Pad (R7C7) - Nota 50</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="179">
+  <Name>[180] Pad (R7C8) - Nota 51</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="180">
+  <Name>[181] Pad (R6C1) - Nota 52</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="181">
+  <Name>[182] Pad (R6C2) - Nota 53</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="182">
+  <Name>[183] Pad (R6C3) - Nota 54</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="183">
+  <Name>[184] Pad (R6C4) - Nota 55</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="184">
+  <Name>[185] Pad (R6C5) - Nota 56</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="185">
+  <Name>[186] Pad (R6C6) - Nota 57</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="186">
+  <Name>[187] Pad (R6C7) - Nota 58</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="187">
+  <Name>[188] Pad (R6C8) - Nota 59</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="188">
+  <Name>[189] Pad (R5C1) - Nota 60</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="189">
+  <Name>[190] Pad (R5C2) - Nota 61</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="190">
+  <Name>[191] Pad (R5C3) - Nota 62</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="191">
+  <Name>[192] Pad (R5C4) - Nota 63</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="192">
+  <Name>[193] Pad (R5C5) - Nota 64</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="193">
+  <Name>[194] Pad (R5C6) - Nota 65</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="194">
+  <Name>[195] Pad (R5C7) - Nota 66</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="195">
+  <Name>[196] Pad (R5C8) - Nota 67</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="196">
+  <Name>[197] Pad (R4C1) - Nota 68</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="197">
+  <Name>[198] Pad (R4C2) - Nota 69</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="198">
+  <Name>[199] Pad (R4C3) - Nota 70</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="199">
+  <Name>[200] Pad (R4C4) - Nota 71</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="200">
+  <Name>[201] Pad (R4C5) - Nota 72</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="201">
+  <Name>[202] Pad (R4C6) - Nota 73</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="202">
+  <Name>[203] Pad (R4C7) - Nota 74</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="203">
+  <Name>[204] Pad (R4C8) - Nota 75</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="204">
+  <Name>[205] Pad (R3C1) - Nota 76</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="205">
+  <Name>[206] Pad (R3C2) - Nota 77</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="206">
+  <Name>[207] Pad (R3C3) - Nota 78</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="207">
+  <Name>[208] Pad (R3C4) - Nota 79</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="208">
+  <Name>[209] Pad (R3C5) - Nota 80</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="209">
+  <Name>[210] Pad (R3C6) - Nota 81</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="210">
+  <Name>[211] Pad (R3C7) - Nota 82</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="211">
+  <Name>[212] Pad (R3C8) - Nota 83</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="212">
+  <Name>[213] Pad (R2C1) - Nota 84</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="213">
+  <Name>[214] Pad (R2C2) - Nota 85</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="214">
+  <Name>[215] Pad (R2C3) - Nota 86</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="215">
+  <Name>[216] Pad (R2C4) - Nota 87</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="216">
+  <Name>[217] Pad (R2C5) - Nota 88</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="217">
+  <Name>[218] Pad (R2C6) - Nota 89</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="218">
+  <Name>[219] Pad (R2C7) - Nota 90</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="219">
+  <Name>[220] Pad (R2C8) - Nota 91</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="220">
+  <Name>[221] Pad (R1C1) - Nota 92</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="221">
+  <Name>[222] Pad (R1C2) - Nota 93</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="222">
+  <Name>[223] Pad (R1C3) - Nota 94</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="223">
+  <Name>[224] Pad (R1C4) - Nota 95</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="224">
+  <Name>[225] Pad (R1C5) - Nota 96</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="225">
+  <Name>[226] Pad (R1C6) - Nota 97</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="226">
+  <Name>[227] Pad (R1C7) - Nota 98</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="227">
+  <Name>[228] Pad (R1C8) - Nota 99</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="513">
+  <Name>[514] Touch Strip - Pitch Bend</Name>
+  <Type>Slider</Type>
+ </Channel>
+</InputProfile>
